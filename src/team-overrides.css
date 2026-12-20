@@ -1,0 +1,1 @@
+.section-dark .team-list{grid-template-columns:repeat(2,1fr)}.section-dark .team-member-featured{grid-column:1/-1}.initials-nomfundo{background:#a36f50}@media(max-width:720px){.section-dark .team-list{grid-template-columns:1fr}.section-dark .team-member-featured{grid-column:auto}}

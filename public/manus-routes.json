@@ -1,0 +1,9 @@
+{
+  "routes": [
+    { "path": "/", "title": "Almasi Skin | Home" },
+    { "path": "/digital-skin.html", "title": "Almasi Skin | Digital Skin" },
+    { "path": "/products.html", "title": "Almasi Skin | Products" },
+    { "path": "/about.html", "title": "Almasi Skin | About us" },
+    { "path": "/contact.html", "title": "Almasi Skin | Contact" }
+  ]
+}

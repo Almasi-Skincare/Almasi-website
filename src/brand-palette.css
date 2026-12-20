@@ -1,0 +1,72 @@
+/* Almasi logo palette: deep emerald, warm gold, purple, white, and restrained tints. */
+:root{
+  --bg:#fafbf8;
+  --white:#ffffff;
+  --ink:#173a30;
+  --muted:#60756d;
+  --line:#d8e2dc;
+  --teal:#07513d;
+  --teal-dark:#043629;
+  --people-green:#07513d;
+  --violet:#8b5ca7;
+  --gold:#c99a4a;
+  --soft:#eef4ef;
+  --soft-violet:#f3edf6;
+}
+
+::selection{background:#ead7ad;color:var(--teal-dark)}
+.site-header{background:rgba(250,251,248,.94)}
+.site-header.is-scrolled{box-shadow:0 5px 20px rgba(4,54,41,.08)}
+.brand strong{color:var(--teal-dark)}
+.brand small{color:var(--muted)}
+.main-nav a,.header-action{color:#36564b}
+.main-nav a:hover,.footer-links a:hover,.main-nav a.active{color:var(--violet)}
+.button:hover{box-shadow:0 8px 18px rgba(4,54,41,.14)}
+.badge-dot,.live-dot{background:var(--gold);box-shadow:0 0 0 4px rgba(201,154,74,.16)}
+.hero-trust{color:#71857d}
+
+.demo-window{border-color:#cbd9d1;background:#f1f6f1;box-shadow:0 20px 55px rgba(4,54,41,.12)}
+.demo-topbar{color:#6d8279;border-bottom-color:#dce6df}
+.window-dots i{background:#d6e0da}
+.window-dots i:first-child{background:#d9b66d}
+.demo-sidebar{color:#82978d;background:#e6efe8}
+.demo-content{background:#fbfcfa}
+.demo-heading small,.profile-card small,.concern-card small,.routine-card small{color:#70877c}
+.profile-card,.concern-card,.routine-card{border-color:#dce6df}
+.profile-ring{border-color:#e4d6ed;border-top-color:var(--teal);border-right-color:var(--teal)}
+.bar-row{color:#60766d}
+.bar-row b{background:#e5eee8}
+.routine-card{border-color:#e3d8ea}
+
+.platform-banner{background:var(--teal)}
+.platform-banner .section-label{color:#ead6a6}
+.step-card-featured{border-color:var(--violet);background:var(--violet)}
+.capability-dark{border-color:var(--teal-dark);background:var(--teal-dark)}
+.step-card-featured p{color:#d9e8df}
+.step-card-featured a{color:#e2eee7}
+.capability-dark p,.dark-capability-grid p{color:#d0e1d8}
+.analysis-visual span{border-color:rgba(7,81,61,.35)}
+.analysis-visual span:nth-child(2){border-color:var(--gold)}
+.analysis-visual span:nth-child(3){border-color:var(--teal)}
+.recommendation-visual span{color:#d7b878}
+.capability-wide{background:var(--soft)}
+
+.section-dark{background:var(--teal-dark)}
+.section-dark h2 span,.section-dark h1 span{color:var(--white)}
+.section-dark .section-label,.section-dark .team-member span{color:#e0bb72}
+.section-dark .about-heading p,.section-dark .story-point p{color:#d2e1d9}
+.section-dark .team-member{border-color:#d8e2dc}
+.initials,.initials-alt,.initials-nomfundo{background:var(--people-green)}
+
+.product-stage{background:linear-gradient(135deg,#f3edf6,#e8dcef)}
+.stage-note{border-color:rgba(7,81,61,.2);color:var(--teal)}
+.bottle{filter:drop-shadow(20px 25px 16px rgba(4,54,41,.18))}
+.tile-two{background:linear-gradient(135deg,#f0e9f4,#d6c1df)}
+
+.contact-details a,.form-note{color:var(--teal)}
+.contact-form input,.contact-form select,.contact-form textarea{border-color:#cadbd1}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline-color:rgba(7,81,61,.2);border-color:var(--teal)}
+.site-footer{background:#5e3f76;color:#eee7f3}
+.site-footer .footer-links a{color:#c8ddd2}
+.footer-inner .brand small{color:#a8c6b8}
+.footer-bottom{border-top-color:rgba(255,255,255,.2);color:#a8c6b8}

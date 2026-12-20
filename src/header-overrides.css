@@ -1,0 +1,9 @@
+/* Header navigation remains visible at every breakpoint; no hidden hamburger state. */
+@media (max-width: 720px) {
+  .header-inner { gap: 14px; }
+  .main-nav { display: flex; flex: 1; min-width: 0; gap: 15px; overflow-x: auto; scrollbar-width: none; }
+  .main-nav::-webkit-scrollbar { display: none; }
+  .main-nav a { flex: 0 0 auto; white-space: nowrap; font-size: 10px; }
+  .header-action, .menu-toggle, .mobile-nav { display: none !important; }
+  h1, h2, h3 { overflow-wrap: anywhere; }
+}
