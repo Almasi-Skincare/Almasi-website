@@ -12,21 +12,6 @@ desktopLayout.addEventListener('change', (event) => {
   if (event.matches && mobileNav) mobileNav.open = false;
 });
 
-const previewSteps = document.querySelectorAll('[data-preview-step]');
-const previewPanels = new Map(
-  Array.from(previewSteps, (step) => [step, document.getElementById(step.getAttribute('aria-controls'))])
-);
-
-previewSteps.forEach((step) => {
-  step.addEventListener('click', () => {
-    previewPanels.forEach((panel, button) => {
-      const isSelected = button === step;
-      button.setAttribute('aria-pressed', String(isSelected));
-      panel.hidden = !isSelected;
-    });
-  });
-});
-
 const contactForm = document.querySelector('[data-contact-form]');
 
 const productNames = new Map([
@@ -97,16 +82,26 @@ if (productCollection) {
 if (contactForm) {
   const fields = contactForm.elements;
   const topic = fields.namedItem('topic');
-  const requestedTopic = new URLSearchParams(window.location.search).get('topic');
+  const params = new URLSearchParams(window.location.search);
+  const requestedTopic = params.get('topic');
 
   if (Array.from(topic.options).some((option) => option.value === requestedTopic)) {
     topic.value = requestedTopic;
   }
 
-  const productName = productNames.get(new URLSearchParams(window.location.search).get('product'));
+  const productName = productNames.get(params.get('product'));
+  const digitalSkinPlatforms = new Map([
+    ['apple', 'the Apple App Store'],
+    ['google', 'Google Play'],
+    ['huawei', 'Huawei AppGallery'],
+    ['web', 'the web'],
+  ]);
+  const platform = digitalSkinPlatforms.get(params.get('platform'));
 
   if (productName) {
     fields.namedItem('message').value = `Hi Almasi, I’d like to know more about ${productName}.`;
+  } else if (requestedTopic === 'digital-skin' && platform) {
+    fields.namedItem('message').value = `Hi Almasi, I’d like to know when Digital Skin will be available on ${platform}.`;
   }
 
   contactForm.addEventListener('submit', (event) => {
