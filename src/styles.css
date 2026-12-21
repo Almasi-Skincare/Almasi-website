@@ -323,9 +323,8 @@ h3 { font-size: clamp(1.9rem, 3vw, 2.65rem); }
 .story-grid { align-items: start; }
 .story-copy p:first-child { margin-top: 0; }
 .story-copy .lead { color: var(--ink); font-size: 1.22rem; }
-.team-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 1rem; }
+.team-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .team-grid article { padding: clamp(1.05rem, 2.5vw, 2rem); border: 1px solid var(--line); background: var(--white); }
-.team-grid .team-founder { background: var(--lilac); }
 .team-grid h3 { margin-top: .65rem; }
 .milestones { display: grid; grid-template-columns: repeat(4, 1fr); padding: 0; list-style: none; border-top: 1px solid var(--line); }
 .milestones li { padding: 1.15rem; border-right: 1px solid var(--line); }
@@ -361,16 +360,13 @@ h3 { font-size: clamp(1.9rem, 3vw, 2.65rem); }
 .contact-form button:disabled { cursor: wait; opacity: .65; }
 .form-status[data-state="success"] { color: #23563f; }
 .form-status[data-state="error"] { color: #8b303b; }
-.faq-list { border-top: 1px solid #cdbdce; }
-.faq-list details { border-bottom: 1px solid #cdbdce; }
-.faq-list summary { padding: 1.15rem 0; font-weight: 700; cursor: pointer; }
-.faq-list summary::marker { color: var(--plum); }
-.faq-list p { padding: 0 0 1.1rem; color: var(--muted); }
-.faq-list a { color: var(--plum); }
 
 .site-footer { background: #f4ede6; }
 .footer-main { display: flex; align-items: center; justify-content: space-between; gap: 1.1rem 2rem; padding-block: 1.4rem; }
-.footer-bottom { display: flex; justify-content: space-between; gap: .75rem; border-top: 1px solid var(--line); padding-block: .9rem; font-size: .77rem; color: var(--muted); }
+.footer-bottom { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .75rem 1.5rem; border-top: 1px solid var(--line); padding-block: .9rem; font-size: .77rem; color: var(--muted); }
+.policy-links { display: flex; flex-wrap: wrap; gap: .4rem 1.15rem; }
+.policy-links a { text-underline-offset: .2em; }
+.policy-links a[aria-current="page"] { color: var(--ink); font-weight: 700; }
 
 /* Campaign photography and the product collection share the site's brand system. */
 .campaign-hero {
@@ -540,8 +536,6 @@ h3 { font-size: clamp(1.9rem, 3vw, 2.65rem); }
   .shell { width: calc(100% - 4rem); }
   .main-nav { gap: 1.55rem; }
   .feature-grid, .story-grid { gap: 2.6rem; }
-  .team-grid { grid-template-columns: 1fr 1fr; }
-  .team-founder { grid-column: 1 / -1; }
   .campaign-copy { padding-right: 1.5rem; }
   .campaign-copy h1 { font-size: 6rem; }
   .hero-actions { gap: .3rem 1.15rem; }

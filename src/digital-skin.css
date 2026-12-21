@@ -167,31 +167,95 @@
   .ds-reading-name { font-size: clamp(.63rem, 2.4vw, .76rem); }
 }
 
-.ds-learn { background: #ece3ed; }
-.ds-learn-title { display: grid; grid-template-columns: 1.15fr .85fr; gap: 2rem 4rem; align-items: end; }
-.ds-learn-title .eyebrow, .ds-check .eyebrow, .ds-faq .eyebrow { margin-bottom: 1rem; }
-.ds-learn-title > p { color: var(--muted); font-size: 1rem; }
-.ds-routine { display: grid; grid-template-columns: repeat(3,1fr); gap: 2.5rem; margin-top: 3.25rem; }
-.ds-routine article { padding-top: 1.5rem; border-top: 1px solid #c6b3c7; }
-.ds-routine-icon { margin-bottom: 1.5rem; }
-.ds-routine-icon svg { width: 2.1rem; height: 2.1rem; stroke: var(--plum); stroke-width: 1.2; }
-.ds-routine h3 { font-size: 2.4rem; }
-.ds-routine p { margin-top: .9rem; color: var(--muted); font-size: .92rem; }
-.ds-source-link { display: inline-flex; gap: .5rem; margin-top: 2.5rem; color: #705675; font-size: .73rem; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-.ds-check { background: #faf6f0; }
-.ds-check-grid { display: grid; grid-template-columns: 1fr .9fr; align-items: center; gap: clamp(2rem,7vw,7rem); }
-.ds-check-copy > p:not(.eyebrow) { margin-top: 1.4rem; color: var(--muted); }
-.ds-check-copy .text-link { margin-top: 1.5rem; }
-.ds-journal { border: 1px solid #d5c7d5; padding: 1.7rem; background: #fffcf9; box-shadow: .8rem .8rem 0 #ece1ef; }
-.ds-journal-header { display: flex; align-items: center; gap: .85rem; padding-bottom: 1.25rem; }
-.ds-journal-header h3 { font-size: 2rem; }
-.ds-journal-header p { margin-top: .2rem; color: var(--muted); font-size: .7rem; }
-.ds-journal-mark { display: grid; place-items: center; background: var(--plum); width: 2.5rem; height: 2.5rem; color: var(--gold); border-radius: .55rem; }
-.ds-journal ol { padding: 0; margin: 0; list-style: none; }
-.ds-journal li { padding: 1rem 0; border-top: 1px solid var(--line); }
-.ds-journal-time { font-size: .66rem; color: var(--plum); text-transform: uppercase; letter-spacing: .08em; }
-.ds-journal li p { font-size: .9rem; margin-top: .35rem; }
-.ds-faq { border-top: 1px solid var(--line); }
+.ds-learn {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: var(--white);
+  background: #211523;
+}
+.ds-learn-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+}
+.ds-learn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #211523e6, #211523a6 24%, #21152300 55%),
+    linear-gradient(0deg, #21152366, transparent 35%);
+  pointer-events: none;
+}
+.ds-learn-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: clamp(38rem, 55vw, 52rem);
+  padding-block: clamp(2rem, 4vw, 4rem);
+}
+.ds-learn .eyebrow { color: var(--gold); }
+.ds-learn-copy { max-width: 43%; padding-bottom: 1rem; }
+.ds-learn-copy h2 { font-size: clamp(3.5rem, 5.8vw, 6rem); }
+.ds-learn-copy h2 > :is(span, em) { display: block; }
+.ds-learn-copy h2 em { color: var(--gold); }
+.ds-learn-copy > p {
+  max-width: 31ch;
+  margin-top: 1.5rem;
+  color: #f5eaf0;
+  font-size: clamp(1rem, 1.2vw, 1.15rem);
+}
+.ds-check { background: #302333; }
+.ds-progress {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  isolation: isolate;
+}
+.ds-progress-title {
+  grid-area: 1 / 1;
+  z-index: 1;
+  align-self: center;
+  padding: clamp(2rem, 6vw, 6rem) .75rem;
+  color: var(--white);
+  background: radial-gradient(ellipse at center, #1b1120f0, #1b1120b3 45%, #1b112000 75%);
+  font-size: clamp(2.5rem, 5.8vw, 5.35rem);
+  text-align: center;
+  text-shadow: 0 .1em .38em #170e1b;
+}
+.ds-progress-title em { color: var(--gold); }
+.ds-progress-grid {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ds-progress-day {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background-color: #302333;
+  background-image: url('/assets/brand/digital-skin-days-1-90.jpg');
+  background-size: var(--crop-width) var(--crop-height);
+  background-position: var(--position-x) var(--position-y);
+  background-repeat: no-repeat;
+}
+.ds-progress-day--final { background-image: url('/assets/brand/digital-skin-days-91-100.jpg'); }
+.ds-progress-day span {
+  position: absolute;
+  inset: auto 0 0;
+  padding: .65rem .45rem .3rem;
+  color: #fff9f2;
+  background: linear-gradient(transparent, #160d1ae6);
+  font-size: clamp(.55rem, .85vw, .8rem);
+  line-height: 1.2;
+}
 .ds-downloads { background: radial-gradient(ellipse at top right,#553252,transparent 70%), #241728; border: 0; padding-block: 4.5rem; }
 .ds-downloads .digital-platforms-inner { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 3rem; }
 .ds-downloads h2 { margin-top: .9rem; font-size: clamp(3.2rem,5vw,5rem); }
@@ -201,12 +265,15 @@
 .ds-downloads .digital-platform-links a:hover { background: var(--gold); }
 .ds-downloads .digital-platform-links svg { width: 1.55rem; height: 1.55rem; }
 @media (max-width: 700px) {
-  .ds-learn-title, .ds-check-grid, .ds-downloads .digital-platforms-inner { grid-template-columns: 1fr; gap: 2rem; }
-  .ds-routine { grid-template-columns: 1fr; gap: 1.6rem; margin-top: 2rem; }
-  .ds-routine-icon { float: left; margin: 0 1rem 0 0; }
-  .ds-routine h3 { font-size: 2.35rem; }
-  .ds-check { overflow: hidden; }
-  .ds-journal { margin-right: .8rem; }
+  .ds-downloads .digital-platforms-inner { grid-template-columns: 1fr; gap: 2rem; }
+  .ds-learn-image { height: clamp(21rem, 80vw, 31rem); object-position: right center; }
+  .ds-learn::after { background: linear-gradient(180deg, #21152333, transparent 10rem, #211523 29rem); }
+  .ds-learn-content { min-height: 42rem; }
+  .ds-learn-copy { max-width: none; padding-bottom: 0; padding-top: 20rem; }
+  .ds-learn-copy h2 { font-size: clamp(3rem, 9vw, 4.5rem); }
+  .ds-progress-title em { display: block; }
+  .ds-progress-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .ds-progress-day span { padding-inline: .3rem; font-size: .6rem; }
   .ds-downloads { padding-block: 3rem; }
   .ds-downloads .digital-platform-links a { min-height: 3.75rem; font-size: .85rem; gap: .55rem; }
 }

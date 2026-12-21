@@ -1,0 +1,91 @@
+.policy-page .policy-header {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  min-height: clamp(26rem, 38vw, 36rem);
+  padding-block: clamp(3.5rem, 6vw, 6rem);
+  color: var(--white);
+  background: #281c2b;
+}
+
+.policy-header::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto auto;
+  height: 100%;
+  max-width: 100%;
+  aspect-ratio: 1.31;
+  /* The image is tall enough to frame the bottles and all three lines of the tagline. */
+  background:
+    linear-gradient(90deg, #281c2b, #281c2bdc 8%, #281c2b43 22%, #281c2b00 32%),
+    url('/assets/brand/almasi-policy-display.jpg') left 69% / auto 153% no-repeat;
+}
+
+.policy-header h1 {
+  max-width: min(49%, 40rem);
+  font-size: clamp(3.5rem, 6.25vw, 6.75rem);
+  text-wrap: balance;
+}
+.policy-header .policy-intro {
+  max-width: min(43%, 34rem);
+  margin-top: 1.15rem;
+  color: #f6eaf0;
+}
+
+.policy-layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 1fr) minmax(0, 3fr);
+  align-items: start;
+  gap: clamp(2rem, 6vw, 6rem);
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+
+.policy-contents {
+  padding: 1rem 0;
+  border-block: 1px solid var(--line);
+}
+
+.policy-contents ul { list-style: none; padding-left: 0; }
+.policy-contents li + li { margin-top: .5rem; }
+.policy-contents a, .policy-body a { text-underline-offset: .2em; overflow-wrap: anywhere; }
+.policy-contents a { font-size: .9rem; }
+.policy-body { max-width: 70ch; }
+.policy-body section { scroll-margin-top: 2rem; }
+.policy-body section + section { margin-top: 2.5rem; }
+.policy-body h2 { font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: .6rem; }
+.policy-body p + p, .policy-body ul + p { margin-top: .85rem; }
+.policy-body ul { padding-left: 1.25rem; margin-block: .75rem; }
+.policy-body li + li { margin-top: .4rem; }
+.policy-body address { font-style: normal; }
+.policy-body .policy-notice {
+  margin-block: 1rem;
+  padding: 1rem 1.25rem;
+  border-inline-start: 3px solid var(--plum);
+  background: var(--lilac);
+}
+
+@media (max-width: 820px) {
+  .policy-page .policy-header {
+    --policy-photo-height: clamp(15rem, 52vw, 21rem);
+    min-height: 0;
+    padding-block: calc(var(--policy-photo-height) + 1rem) 2.5rem;
+  }
+
+  .policy-header::before {
+    height: var(--policy-photo-height);
+    background:
+      linear-gradient(0deg, #281c2b, #281c2b00 8%),
+      linear-gradient(90deg, #281c2b, #281c2b00 28%),
+      url('/assets/brand/almasi-policy-display.jpg') left 69% / auto 153% no-repeat;
+  }
+
+  .policy-header h1 { max-width: 34rem; font-size: clamp(2.85rem, 9vw, 5rem); text-wrap: wrap; }
+  .policy-header .policy-intro { max-width: 34rem; }
+}
+
+@media (max-width: 700px) {
+  .policy-layout { grid-template-columns: 1fr; }
+}

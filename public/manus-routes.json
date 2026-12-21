@@ -4,6 +4,10 @@
     { "path": "/digital-skin.html", "title": "Almasi Skin | Digital Skin" },
     { "path": "/products.html", "title": "Almasi Skin | Products" },
     { "path": "/about.html", "title": "Almasi Skin | About us" },
-    { "path": "/contact.html", "title": "Almasi Skin | Contact" }
+    { "path": "/contact.html", "title": "Almasi Skin | Contact" },
+    { "path": "/privacy-policy.html", "title": "Almasi Skin | Privacy Policy" },
+    { "path": "/terms-and-conditions.html", "title": "Almasi Skin | Terms and Conditions" },
+    { "path": "/refund-policy.html", "title": "Almasi Skin | Refund Policy" },
+    { "path": "/earn-and-refer-policy.html", "title": "Almasi Skin | Earn & Refer Policy" }
   ]
 }

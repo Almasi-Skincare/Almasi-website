@@ -39,22 +39,28 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  min-height: clamp(30rem, 43vw, 39rem);
+  min-width: 0;
 }
-.founding-heading h2 { max-width: 32rem; }
+.founding-heading h2 {
+  max-width: none;
+  font-size: clamp(2.5rem, 3.8vw, 4rem);
+  line-height: 1.03;
+  text-wrap: initial;
+}
+.founding-heading h2 > :is(span, em) { display: block; }
 .founding-products {
   position: relative;
   flex: 0 0 auto;
   width: 100%;
-  height: clamp(17rem, 26vw, 24rem);
-  margin-top: auto;
+  height: clamp(15rem, 21vw, 19rem);
+  margin-top: 1rem;
   object-fit: contain;
   object-position: center bottom;
   z-index: -1;
   pointer-events: none;
 }
 .founding-section .story-copy {
-  align-self: center;
+  align-self: start;
   font-size: clamp(1.1rem, 1.45vw, 1.25rem);
   line-height: 1.8;
 }
@@ -63,6 +69,85 @@
   line-height: 1.55;
 }
 .founding-section .story-copy p + p { margin-top: 1.25rem; }
+
+#our-team {
+  padding-block: clamp(1rem, 2vw, 1.75rem);
+  scroll-margin-top: 6.125rem;
+  color: var(--white);
+  background: #000;
+}
+
+#team-heading {
+  display: block;
+  margin-bottom: clamp(1rem, 2vw, 1.75rem);
+  color: var(--gold);
+}
+
+#team-heading em { color: inherit; }
+
+.team-grid .team-founder {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+  padding: 0;
+  color: var(--ink);
+  border-color: var(--line);
+  background: var(--lilac);
+}
+
+.team-founder-portrait {
+  position: relative;
+  min-height: clamp(23rem, 38vw, 34rem);
+}
+
+.team-founder-portrait img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 14%;
+}
+
+.team-founder-copy {
+  align-self: center;
+  padding: clamp(1.65rem, 5vw, 5rem);
+}
+
+.team-founder-copy h3 {
+  font-size: clamp(2.7rem, 5.25vw, 5rem);
+  text-wrap: balance;
+}
+
+.team-founder-copy p:last-child { max-width: 38ch; }
+.team-founder-copy .eyebrow { color: var(--plum); }
+.team-grid .team-founder-copy p:not(.eyebrow) { color: var(--muted); }
+
+.team-grid .team-profile {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: clamp(22rem, 32vw, 28rem);
+  color: var(--white);
+  border-color: transparent;
+  background:
+    linear-gradient(0deg, #1b141e 3%, #1b141ef2 20%, #1b141ebf 36%, #1b141e00 62%),
+    var(--team-portrait) var(--team-portrait-position, right top) / auto var(--team-portrait-scale, 148%) no-repeat #000;
+}
+
+.team-profile-clearance { --team-portrait: url('/assets/team/clearance-morumudi.jpg'); }
+.team-profile-tlotliso {
+  --team-portrait: url('/assets/team/tlotliso-kama-cutout.png');
+  --team-portrait-position: right clamp(1.25rem, 3.5vw, 3.5rem) top 0;
+  --team-portrait-scale: 132%;
+}
+
+.team-profile .eyebrow { color: var(--gold); }
+.team-profile h3 { font-size: clamp(2.35rem, 4vw, 3.5rem); }
+.team-grid .team-profile p:not(.eyebrow) {
+  max-width: 33ch;
+  color: #f6eaf0;
+}
 
 .milestones-section {
   color: #fff9f2;
@@ -94,10 +179,12 @@
     background: linear-gradient(180deg, transparent 12rem, #281c2b70 18rem, #281c2b 24rem);
   }
   .about-hero .feature-copy { max-width: none; }
-  .founding-heading { min-height: 32rem; }
-  .founding-products { height: 21rem; }
+  .founding-products { height: clamp(15rem, 65vw, 20rem); }
   .founding-section .story-copy { font-size: 1.05rem; line-height: 1.75; }
   .founding-section .story-copy .lead { font-size: 1.35rem; }
+  #our-team { scroll-margin-top: 4.75rem; }
+  .team-grid .team-founder { grid-template-columns: 1fr; }
+  .team-founder-portrait { min-height: 0; aspect-ratio: 4 / 5; }
   .milestones-section { background-position: 52% top; }
   .milestones-section .section-heading { margin-bottom: 9rem; }
 }
