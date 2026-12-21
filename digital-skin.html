@@ -52,36 +52,80 @@
       </div>
     </section>
 
-    <section class="ds-analysis dark" id="experience" aria-labelledby="analysis-title" data-skin-analysis data-state="ready">
+    <section class="ds-analysis dark" id="experience" aria-labelledby="analysis-title" data-skin-analysis>
       <h2 id="analysis-title" class="ds-analysis-title">Meet your skin.<br><em>Beyond the surface.</em></h2>
       <div class="ds-face-stage">
-        <img class="ds-analysis-portrait" src="/assets/brand/digital-skin-portrait.jpg" alt="AI-generated portrait with 18 illustrative skin analysis points. All percentages are sample values, not actual measurements." width="800" height="1200" loading="lazy">
-        <div class="ds-face-shade" aria-hidden="true"></div>
-        <svg class="ds-face-map" fill="none" aria-hidden="true"></svg>
-        <div class="ds-scan-light" aria-hidden="true"></div>
-        <ul class="ds-signals ds-signals-left" aria-label="Sample skin analysis, left">
-              <li class="ds-signal" data-face-point="330,350" style="--reveal-delay:0ms"><span>Fine lines</span><strong>24<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="300,420" style="--reveal-delay:45ms"><span>Aging signs</span><strong>22<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="285,555" style="--reveal-delay:90ms"><span>Dark circles</span><strong>31<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="270,585" style="--reveal-delay:135ms"><span>Eye bags</span><strong>27<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="305,625" style="--reveal-delay:180ms"><span>Pore visibility</span><strong>48<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="365,660" style="--reveal-delay:225ms"><span>Blackheads</span><strong>29<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="265,690" style="--reveal-delay:270ms"><span>Texture</span><strong>71<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="275,730" style="--reveal-delay:315ms"><span>Pigmentation</span><strong>40<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="330,805" style="--reveal-delay:360ms"><span>Acne</span><strong>18<small>%</small></strong></li>
+        <ul class="ds-reading-panel ds-readings-left" aria-label="First group of sample skin results">
+          <li class="ds-reading ds-accent-gold" style="--score: 22%">
+            <strong class="ds-score">22<small>%</small></strong><span class="ds-reading-name">Aging signs</span>
+          </li>
+          <li class="ds-reading ds-accent-gold" style="--score: 24%" data-skin-guide="forehead">
+            <strong class="ds-score">24<small>%</small></strong><span class="ds-reading-name">Fine lines</span>
+          </li>
+          <li class="ds-reading ds-accent-lilac" style="--score: 27%">
+            <strong class="ds-score">27<small>%</small></strong><span class="ds-reading-name">Eye bags</span>
+          </li>
+          <li class="ds-reading ds-accent-lilac" style="--score: 31%" data-skin-guide="under-eye">
+            <strong class="ds-score">31<small>%</small></strong><span class="ds-reading-name">Dark circles</span>
+          </li>
+          <li class="ds-reading ds-accent-iris" style="--score: 29%">
+            <strong class="ds-score">29<small>%</small></strong><span class="ds-reading-name">Blackheads</span>
+          </li>
+          <li class="ds-reading ds-accent-iris" style="--score: 48%" data-skin-guide="pores">
+            <strong class="ds-score">48<small>%</small></strong><span class="ds-reading-name">Pore visibility</span>
+          </li>
+          <li class="ds-reading ds-accent-lilac" style="--score: 36%">
+            <strong class="ds-score">36<small>%</small></strong><span class="ds-reading-name">Uneven tone</span>
+          </li>
+          <li class="ds-reading ds-accent-rose" style="--score: 18%">
+            <strong class="ds-score">18<small>%</small></strong><span class="ds-reading-name">Acne</span>
+          </li>
+          <li class="ds-reading ds-accent-gold" style="--score: 33%">
+            <strong class="ds-score">33<small>%</small></strong><span class="ds-reading-name">Dullness</span>
+          </li>
         </ul>
-        <ul class="ds-signals ds-signals-right" aria-label="Sample skin analysis, right">
-              <li class="ds-signal" data-face-point="480,365" style="--reveal-delay:0ms"><span>Hydration</span><strong>34<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="505,430" style="--reveal-delay:45ms"><span>Oiliness</span><strong>57<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="565,505" style="--reveal-delay:90ms"><span>Redness</span><strong>21<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="555,570" style="--reveal-delay:135ms"><span>Uneven tone</span><strong>36<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="540,630" style="--reveal-delay:180ms"><span>Dark spots</span><strong>28<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="560,680" style="--reveal-delay:225ms"><span>Dryness</span><strong>31<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="535,725" style="--reveal-delay:270ms"><span>Dullness</span><strong>33<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="510,785" style="--reveal-delay:315ms"><span>Firmness</span><strong>68<small>%</small></strong></li>
-              <li class="ds-signal" data-face-point="465,830" style="--reveal-delay:360ms"><span>Radiance</span><strong>66<small>%</small></strong></li>
+        <figure class="ds-face-visual">
+          <img class="ds-analysis-portrait" src="/assets/brand/digital-skin-portrait.jpg" alt="AI-generated portrait with illustrative skin analysis highlights and sample scores" width="800" height="1200" loading="lazy">
+          <div class="ds-skin-zones" aria-hidden="true">
+            <span class="ds-skin-zone ds-zone-lines ds-accent-gold" data-skin-zone="forehead" style="--x: 43%; --y: 30%; --size: 17%; --angle: -6deg"></span>
+            <span class="ds-skin-zone ds-accent-teal" data-skin-zone="temple" style="--x: 65%; --y: 34%; --size: 10%; --angle: 25deg"></span>
+            <span class="ds-skin-zone ds-accent-lilac" data-skin-zone="under-eye" style="--x: 36%; --y: 46%; --size: 17%; --angle: 8deg"></span>
+            <span class="ds-skin-zone ds-zone-points ds-accent-iris" data-skin-zone="pores" style="--x: 34%; --y: 51%; --size: 15%; --angle: 3deg"></span>
+            <span class="ds-skin-zone ds-zone-points ds-accent-iris" data-skin-zone="texture" style="--x: 66%; --y: 49%; --size: 15%; --angle: -14deg"></span>
+            <span class="ds-skin-zone ds-zone-points ds-accent-lilac" data-skin-zone="pigment" style="--x: 65%; --y: 56%; --size: 14%; --angle: -14deg"></span>
+            <span class="ds-skin-zone ds-accent-rose" data-skin-zone="redness" style="--x: 62%; --y: 63%; --size: 13%; --angle: -31deg"></span>
+          </div>
+        </figure>
+        <ul class="ds-reading-panel ds-readings-right" aria-label="Second group of sample skin results">
+          <li class="ds-reading ds-accent-teal" style="--score: 34%" data-skin-guide="temple">
+            <strong class="ds-score">34<small>%</small></strong><span class="ds-reading-name">Hydration</span>
+          </li>
+          <li class="ds-reading ds-accent-teal" style="--score: 57%">
+            <strong class="ds-score">57<small>%</small></strong><span class="ds-reading-name">Oiliness</span>
+          </li>
+          <li class="ds-reading ds-accent-iris" style="--score: 71%" data-skin-guide="texture">
+            <strong class="ds-score">71<small>%</small></strong><span class="ds-reading-name">Texture</span>
+          </li>
+          <li class="ds-reading ds-accent-teal" style="--score: 31%">
+            <strong class="ds-score">31<small>%</small></strong><span class="ds-reading-name">Dryness</span>
+          </li>
+          <li class="ds-reading ds-accent-lilac" style="--score: 40%" data-skin-guide="pigment">
+            <strong class="ds-score">40<small>%</small></strong><span class="ds-reading-name">Pigmentation</span>
+          </li>
+          <li class="ds-reading ds-accent-lilac" style="--score: 28%">
+            <strong class="ds-score">28<small>%</small></strong><span class="ds-reading-name">Dark spots</span>
+          </li>
+          <li class="ds-reading ds-accent-rose" style="--score: 21%" data-skin-guide="redness">
+            <strong class="ds-score">21<small>%</small></strong><span class="ds-reading-name">Redness</span>
+          </li>
+          <li class="ds-reading ds-accent-gold" style="--score: 66%">
+            <strong class="ds-score">66<small>%</small></strong><span class="ds-reading-name">Radiance</span>
+          </li>
+          <li class="ds-reading ds-accent-gold" style="--score: 68%">
+            <strong class="ds-score">68<small>%</small></strong><span class="ds-reading-name">Firmness</span>
+          </li>
         </ul>
-        <button class="ds-replay" type="button" data-replay-scan aria-label="Replay sample scan">↻</button>
+        <div class="ds-skin-guides" aria-hidden="true"></div>
       </div>
     </section>
 

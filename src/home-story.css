@@ -1,0 +1,43 @@
+.home-story { position: relative; isolation: isolate; overflow: hidden; background: #1b121c; }
+.home-story > :is(.home-hero,.collection-night) { position: relative; z-index: 1; background: transparent; }
+.home-story .home-hero::before { background: linear-gradient(90deg,#211822 0%,#211822ef 16%,#211822a0 36%,#21182214 64%,transparent 83%),linear-gradient(0deg,#211822d6 0,transparent 27%); }
+.home-story .collection-night { overflow: hidden; background: linear-gradient(180deg,#1b121c 0%,#100b13 100%); }
+.collection-body-stars { position: absolute; z-index: -1; top: 0; left: 0; width: 100%; max-width: none; height: auto; pointer-events: none; mix-blend-mode: screen; mask-image: linear-gradient(180deg,#000 78%,transparent 100%); }
+.constellation-continuity { display: block; }
+@media (min-width: 701px) { .home-story .home-hero { min-height: max(clamp(37rem,49vw,46rem),44vw); } }
+.home-story .collection-night::before { opacity: .2; mask-image: linear-gradient(180deg,#000, #000 70%,transparent 96%); }
+.home-story .collection-nav { position: relative; border-bottom-color: #e6c8d23b; }
+.home-story .collection-nav a { background: transparent; text-shadow: 0 1px 9px #100b13; }
+.home-story .collection-heading { min-height: clamp(16rem,25vw,25rem); margin-bottom: .5rem; gap: 1rem; }
+.home-story .collection-heading h2 { max-width: min(36rem,44vw); }
+.home-story .featured-grid { gap: 2rem; }
+.home-story .featured-grid .product-image { --product-transform: none; background: transparent; overflow: visible; aspect-ratio: auto; height: clamp(18rem,26vw,25rem); display: grid; grid-template: minmax(0,1fr) / minmax(0,1fr); place-items: center; }
+.home-story .featured-grid .product-image img { width: 80%; height: 90%; min-width: 0; min-height: 0; object-fit: contain; mix-blend-mode: normal; filter: drop-shadow(0 1rem 1.5rem #08040c70); }
+.home-story .featured-grid .product-image.turned-bottle img { width: 65%; height: 78%; }
+.home-story .featured-grid .product-image.jar img { width: 87%; height: 68%; }
+.home-story .featured-grid .product-image-label { color: #f0dfec; top: .2rem; left: 0; font-weight: 500; }
+.home-story .featured-grid .product-image-arrow { right: 0; bottom: 0; background: #2b1e32a6; color: #edce98; border-color: #edce9866; }
+.home-story .featured-grid .product-card-copy { position: relative; padding-top: 1.5rem; text-shadow: 0 2px 12px #100b13; }
+.home-story .featured-grid .product-card-copy::before { content: ''; position: absolute; z-index: -1; inset: 0 -1rem -1rem; background: linear-gradient(180deg,transparent,#120c18a8 22%,#120c18b8 80%,transparent); }
+.home-story .featured-grid .product-note { color: #edce98; }
+.home-story .featured-grid .product-description { display: block; color: #eee0e8; }
+.home-story .featured-grid .product-explore { border-color: #dac6d254; }
+@media (max-width: 1000px) and (min-width: 701px) {
+  .home-story .collection-heading { min-height: 18rem; }
+  .home-story .featured-grid { gap: 1.2rem; }
+}
+@media (max-width: 700px) {
+  .home-story .home-hero::before { background: linear-gradient(0deg,#211822 0%,#211822ef 24%,#211822a0 47%,#21182219 76%,transparent 95%); }
+  .home-story .collection-heading { min-height: 18rem; padding-top: 0; padding-bottom: 1.5rem; justify-content: end; }
+  .home-story .collection-heading h2 { max-width: 20rem; text-shadow: 0 2px 18px #120b17; }
+  .home-story .featured-grid { grid-template-columns: 1fr; gap: 3.5rem; }
+  .home-story .featured-grid .product-card,.home-story .featured-grid .product-card:last-child { display: block; grid-column: auto; }
+  .home-story .featured-grid .product-image { aspect-ratio: auto; height: 17rem; }
+  .home-story .featured-grid .product-image img { width: 90%; height: 15rem; }
+  .home-story .featured-grid .product-image.jar img { width: 65%; height: 12rem; }
+  .home-story .featured-grid .product-card-copy { padding-top: 1rem; }
+  .home-story .featured-grid .product-image-label { font-size: .49rem; letter-spacing: .07em; }
+  .home-story .featured-grid .product-description { min-height: 0; font-size: .8rem; }
+  .home-story .featured-grid h3 { font-size: 1.8rem; }
+  .home-story .featured-grid .product-explore { font-size: .75rem; margin-top: .6rem; }
+}

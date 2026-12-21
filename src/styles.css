@@ -502,13 +502,16 @@ h3 { font-size: clamp(1.9rem, 3vw, 2.65rem); }
 
 .brand-belief { background: #eee5f0; }
 .belief-grid { display: grid; grid-template-columns: .55fr 1.45fr; gap: 2rem 4rem; }
-.belief-grid > .eyebrow { align-self: start; margin-top: .6rem; }
+.belief-aside > .eyebrow { margin-top: .6rem; }
+.belief-image { width: min(100%, 23rem); margin-top: clamp(1rem, 2vw, 1.5rem); }
+.belief-image img { width: 100%; height: auto; }
 .belief-grid h2 { font-size: clamp(3.3rem, 5vw, 5rem); }
 .belief-grid p:not(.eyebrow) { max-width: 39rem; margin-top: 1.5rem; color: var(--muted); font-size: 1.06rem; }
 .belief-grid .text-link { margin-top: 1.5rem; }
 .digital-feature { background: #302333; }
 .digital-feature .portrait-panel { aspect-ratio: .98; }
 .digital-feature .portrait-panel img { object-position: center 38%; }
+.digital-feature .scan-frame { inset: 8% 24% 19%; width: auto; height: auto; }
 .digital-feature .feature-copy > p:not(.eyebrow) { color: #eee0e8; }
 .digital-feature .development-note { margin-top: .75rem; font-size: .73rem; opacity: .8; }
 .brand-editorial { display: grid; grid-template-columns: 1fr 1fr; background: #ebe1ed; }

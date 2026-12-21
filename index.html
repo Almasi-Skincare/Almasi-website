@@ -10,6 +10,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/src/styles.css">
+  <link rel="stylesheet" href="/src/home-story.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -37,6 +38,7 @@
   </header>
   <main id="main" tabindex="-1">
 
+    <div class="home-story" data-home-story>
     <section class="home-hero dark">
       <picture class="hero-media"><source media="(max-width: 700px)" srcset="/assets/almasi-hero-mobile.jpg"><img src="/assets/almasi-hero.jpg" alt="Woman with naturally textured skin resting her fingertips against her jaw" width="1536" height="1024" fetchpriority="high"></picture>
       <div class="shell home-hero-inner">
@@ -51,7 +53,7 @@
     </section>
 
     <div class="collection-night dark" id="featured-collection">
-      <img class="collection-constellation" src="/assets/brand/collection-constellation.jpg" alt="" width="935" height="1024" decoding="async">
+      <img class="collection-body-stars" src="/assets/brand/collection-body-stars-v3.jpg" alt="" width="1310" height="1201" decoding="async">
       <nav class="collection-nav shell" aria-label="Explore Almasi">
         <a href="/products.html?category=face#collection"><span>For your face</span><small>Serums &amp; moisturisers</small><b aria-hidden="true">↗</b></a>
         <a href="/products.html?category=body#collection"><span>For your body</span><small>Lotions &amp; cleansing</small><b aria-hidden="true">↗</b></a>
@@ -67,7 +69,7 @@
           <div class="product-grid featured-grid">
             <article class="product-card" id="featured-niacinamide" data-category="face" data-product-card data-reveal>
                 <a class="product-image serum" href="/products.html#niacinamide" aria-label="Explore Niacinamide Serum">
-                  <img src="/assets/products/niacinamide.jpg" alt="Almasi Niacinamide Serum facial serum packaging" width="750" height="1000" loading="lazy">
+                  <img src="/assets/products/niacinamide-cutout.png" alt="Almasi Niacinamide Serum facial serum packaging" width="750" height="1000" loading="lazy">
                   <span class="product-image-label">Facial serum</span>
                   <span class="product-image-arrow" aria-hidden="true">↗</span>
                 </a>
@@ -80,7 +82,7 @@
               </article>
             <article class="product-card" id="featured-hydrarestore" data-category="face" data-product-card data-reveal>
                 <a class="product-image jar" href="/products.html#hydrarestore" aria-label="Explore HydraRestore Moisturiser">
-                  <img src="/assets/products/hydrarestore.jpg" alt="Almasi HydraRestore Moisturiser facial moisturiser packaging" width="750" height="1000" loading="lazy">
+                  <img src="/assets/products/hydrarestore-cutout.png" alt="Almasi HydraRestore Moisturiser facial moisturiser packaging" width="1046" height="1000" loading="lazy">
                   <span class="product-image-label">Facial moisturiser</span>
                   <span class="product-image-arrow" aria-hidden="true">↗</span>
                 </a>
@@ -93,7 +95,7 @@
               </article>
             <article class="product-card" id="featured-coconut-vanilla" data-category="body" data-product-card data-reveal>
                 <a class="product-image turned-bottle" href="/products.html#coconut-vanilla" aria-label="Explore Coconut Milk & Vanilla">
-                  <img src="/assets/products/coconut-vanilla.jpg" alt="Almasi Coconut Milk & Vanilla body lotion packaging" width="750" height="1000" loading="lazy">
+                  <img src="/assets/products/coconut-vanilla-cutout.png" alt="Almasi Coconut Milk & Vanilla body lotion packaging" width="583" height="1000" loading="lazy">
                   <span class="product-image-label">Body lotion</span>
                   <span class="product-image-arrow" aria-hidden="true">↗</span>
                 </a>
@@ -109,17 +111,22 @@
       </section>
     </div>
 
+    </div>
+
     <section class="brand-belief section" id="our-approach">
       <div class="shell belief-grid">
-        <p class="eyebrow"><span class="star" aria-hidden="true">✦</span> The Almasi approach</p>
+        <div class="belief-aside">
+          <p class="eyebrow"><span class="star" aria-hidden="true">✦</span> The Almasi approach</p>
+          <figure class="belief-image"><img src="/assets/brand/packaging-noir-cutout.png" alt="Almasi black skincare tube beside a box with gold star-patterned packaging" width="850" height="850" loading="lazy"></figure>
+        </div>
         <div data-reveal><h2>Your skin is individual.<br><em>Your care should be, too.</em></h2><p>We believe feeling good about your skincare starts with understanding it. What’s in the formula. Where it fits in your routine. And what makes sense for you.</p><a class="text-link" href="/about.html">The story behind Almasi <span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
 
-    <section class="section digital-feature dark">
+    <section class="section digital-feature dark" id="digital-skin-preview">
       <div class="shell feature-grid">
         <figure class="portrait-panel" data-reveal>
-          <img src="/assets/almasi-profile.jpg" alt="Woman with naturally textured skin illustrating the Digital Skin experience" width="1024" height="1536" loading="lazy">
+          <img src="/assets/brand/digital-skin-home-portrait.jpg" alt="Man facing the camera in the Digital Skin preview" width="1024" height="1024" loading="lazy">
           <div class="portrait-overlay" aria-hidden="true"><span class="scan-frame"></span><span class="portrait-note"><b>Digital Skin</b><small>A more personal perspective</small></span></div>
         </figure>
         <div class="feature-copy" data-reveal>
@@ -154,5 +161,6 @@
     </div>
   </footer>
   <script type="module" src="/src/main.js"></script>
+  <script type="module" src="/src/home-continuity.js"></script>
 </body>
 </html>
