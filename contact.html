@@ -50,14 +50,16 @@
 
     <section class="section" id="enquire">
       <div class="shell story-grid contact-layout">
-        <div><p class="eyebrow"><span class="star" aria-hidden="true">✦</span> Enquiries</p><h2>Get in <em>touch.</em></h2><p class="contact-info">Email us directly or use the form to prepare a message.</p><a class="text-link contact-email" href="mailto:hello@almasiskin.co.za">hello@almasiskin.co.za <span aria-hidden="true">↗</span></a><p class="location">South Africa</p></div>
-        <form class="contact-form" action="mailto:hello@almasiskin.co.za" method="post" enctype="text/plain" aria-describedby="contact-note" data-contact-form>
+        <div><p class="eyebrow"><span class="star" aria-hidden="true">✦</span> Enquiries</p><h2>Get in <em>touch.</em></h2><p class="contact-info">A question, an idea, a little guidance. Send us a message — we’d love to help.</p><a class="text-link contact-email" href="mailto:hello@almasiskincare.co.za">hello@almasiskincare.co.za <span aria-hidden="true">↗</span></a><p class="location">South Africa</p></div>
+        <form class="contact-form" action="/api/contact.php" method="post" aria-describedby="contact-note" data-contact-form>
           <div class="form-row"><label for="name">Your name<input id="name" name="name" required maxlength="100" autocomplete="name"></label><label for="email">Email address<input id="email" name="email" type="email" required maxlength="254" autocomplete="email"></label></div>
           <label for="topic">What can we help with?<select id="topic" name="topic"><option value="general">General enquiry</option><option value="digital-skin">Digital Skin</option><option value="product-enquiry">Product enquiry</option><option value="products">Product partnerships</option><option value="business">Business or investment</option></select></label>
           <label for="message">Your message<textarea id="message" name="message" rows="5" maxlength="1500" required></textarea></label>
-          <p class="form-note" id="contact-note">This opens a draft in your email app for you to send.</p>
-          <button class="button" type="submit">Open email draft <span aria-hidden="true">↗</span></button>
-          <p class="form-status" data-form-status role="status"></p>
+          <div class="contact-honeypot" aria-hidden="true"><label for="website">Leave this field empty<input id="website" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <p class="form-note" id="contact-note">Your message goes straight to the Almasi team. We’ll reply to the email address you provide.</p>
+          <button class="button" type="submit"><span data-submit-label>Send message</span> <span aria-hidden="true">↗</span></button>
+          <p class="form-status" data-form-status role="status" aria-live="polite" aria-atomic="true"></p>
+          <noscript><p class="form-note">Please enable JavaScript to send this form, or email <a href="mailto:hello@almasiskincare.co.za">hello@almasiskincare.co.za</a>.</p></noscript>
         </form>
       </div>
     </section>

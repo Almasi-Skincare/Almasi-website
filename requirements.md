@@ -34,7 +34,7 @@ The page must cover:
 - Each page has a clear primary next action and consistent footer/navigation.
 - Mobile navigation opens/closes cleanly.
 - Primary CTAs route to the most relevant next page or contact action.
-- Contact form gives an accessible front-end confirmation state.
+- Contact form sends enquiries to the Almasi mailbox through authenticated SMTP and gives accessible sending, success and error states. Credentials remain private on the server.
 - Sections reveal gently as they enter the viewport, with reduced-motion support.
 
 ## Out of scope for this first frontend pass

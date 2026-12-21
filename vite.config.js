@@ -7,6 +7,12 @@ export default defineConfig({
   server: {
     host: '0.0.0.0',
     allowedHosts: true,
+    fs: {
+      deny: ['**/almasi-contact/**', '**/.env', '**/.env.*', '**/*.{crt,pem}', '**/.git/**'],
+    },
+    proxy: {
+      '/api/': 'http://127.0.0.1:8787',
+    },
   },
   build: {
     rollupOptions: {

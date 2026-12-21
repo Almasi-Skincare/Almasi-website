@@ -1,3 +1,10 @@
 node_modules/
 dist/
 .DS_Store
+.env
+.env.*
+!.env.example
+almasi-contact/config.local.php
+almasi-contact/vendor/
+almasi-contact/storage/
+.cpanel-build/

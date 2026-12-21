@@ -1,3 +1,5 @@
+import { connectContactForm } from './contact-form.js';
+
 const mobileNav = document.querySelector('.mobile-nav');
 
 mobileNav?.addEventListener('keydown', (event) => {
@@ -104,20 +106,7 @@ if (contactForm) {
     fields.namedItem('message').value = `Hi Almasi, I’d like to know when Digital Skin will be available on ${platform}.`;
   }
 
-  contactForm.addEventListener('submit', (event) => {
-    event.preventDefault();
-
-    const subject = 'Almasi Skin enquiry — ' + topic.selectedOptions[0].text;
-    const name = fields.namedItem('name').value.trim();
-    const email = fields.namedItem('email').value.trim();
-    const message = fields.namedItem('message').value.trim();
-    const body = [message, '', 'Name: ' + name, 'Email: ' + email].join('\r\n');
-    const address = contactForm.getAttribute('action');
-
-    contactForm.querySelector('[data-form-status]').textContent =
-      'Your email app handles sending. You can also email us directly using the address above.';
-    window.location.href = address + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-  });
+  connectContactForm(contactForm);
 }
 
 if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {

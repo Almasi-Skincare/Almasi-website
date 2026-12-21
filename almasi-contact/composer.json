@@ -1,0 +1,15 @@
+{
+  "name": "almasi/contact",
+  "description": "Private SMTP handler for the Almasi website contact form",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.2",
+    "ext-openssl": "*",
+    "phpmailer/phpmailer": "^7.0.0"
+  },
+  "config": {
+    "allow-plugins": false,
+    "sort-packages": true
+  }
+}

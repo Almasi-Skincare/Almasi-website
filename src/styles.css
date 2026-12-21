@@ -356,6 +356,11 @@ h3 { font-size: clamp(1.9rem, 3vw, 2.65rem); }
 .contact-form > * + * { margin-top: 1rem; }
 .contact-form .form-note, .form-status { color: var(--muted); font-size: .85rem; }
 .form-status:empty { display: none; }
+.contact-form { position: relative; }
+.contact-honeypot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.contact-form button:disabled { cursor: wait; opacity: .65; }
+.form-status[data-state="success"] { color: #23563f; }
+.form-status[data-state="error"] { color: #8b303b; }
 .faq-list { border-top: 1px solid #cdbdce; }
 .faq-list details { border-bottom: 1px solid #cdbdce; }
 .faq-list summary { padding: 1.15rem 0; font-weight: 700; cursor: pointer; }

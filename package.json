@@ -6,7 +6,11 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "dev:mail": "php -S 127.0.0.1:8787 -t public",
+    "test:contact": "php tests/contact.php",
+    "test:contact-form": "node --test tests/contact-form.test.mjs",
+    "package:cpanel": "node scripts/package-cpanel.mjs"
   },
   "devDependencies": {
     "vite": "^6.1.0"
